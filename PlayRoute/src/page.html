@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PlayRoute · 서울 도보 코스</title>
+    <style>
+      /*__CSS__*/
+    </style>
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap nav">
+        <div class="logo">
+          <span class="mark" aria-hidden="true">↗</span>PlayRoute<span
+            class="dot"
+            >.</span
+          >
+        </div>
+        <a class="navlink" href="#catalog"
+          >장소와 출처 <span aria-hidden="true">↘</span></a
+        >
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="intro">
+        <div>
+          <p class="kicker">서울 도보 코스 플래너</p>
+          <h1>오늘의 <em id="regionName">성수</em> 코스<span>.</span></h1>
+        </div>
+        <p class="introText">
+          모임 장소에서 출발해<br />시간과 예산에 맞게 걸어요.
+        </p>
+      </section>
+      <nav class="regionbar" aria-label="동네 선택" id="regionBar"></nav>
+      <div class="layout">
+        <form id="conditions" class="card controls">
+          <h2>모임 조건</h2>
+          <fieldset class="origin-group">
+            <legend>출발점</legend>
+            <div class="origin-actions">
+              <button type="button" id="stationMode">기본역</button
+              ><button type="button" id="placeMode" aria-haspopup="dialog">
+                장소 검색</button
+              ><button type="button" id="mapMode" aria-haspopup="dialog">
+                지도 지정
+              </button>
+            </div>
+            <output id="originName" class="origin-name"></output>
+          </fieldset>
+          <label class="field" for="date"
+            >방문 날짜<input type="date" id="date" required
+          /></label>
+          <div class="pair">
+            <label class="field" for="start"
+              >시작 시각<input
+                type="time"
+                id="start"
+                value="13:00"
+                required /></label
+            ><label class="field" for="end"
+              >종료 시각<input type="time" id="end" value="17:00" required
+            /></label>
+          </div>
+          <label class="field" for="budget"
+            >1인 예산 <span class="unit">원</span
+            ><input
+              id="budget"
+              type="number"
+              min="0"
+              step="1"
+              value="30000"
+              required
+          /></label>
+          <fieldset>
+            <legend>방문 유형 <small>각 1곳</small></legend>
+            <div class="pills">
+              <label
+                ><input type="checkbox" name="type" value="food" checked /><span
+                  >맛집</span
+                ></label
+              ><label
+                ><input type="checkbox" name="type" value="cafe" checked /><span
+                  >카페</span
+                ></label
+              ><label
+                ><input
+                  type="checkbox"
+                  name="type"
+                  value="culture"
+                  checked
+                /><span>놀거리</span></label
+              >
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>최적화 기준</legend>
+            <label class="radio"
+              ><input type="radio" name="goal" value="walk" checked />이동시간
+              최소</label
+            ><label class="radio"
+              ><input type="radio" name="goal" value="cost" />방문 비용
+              최소</label
+            >
+          </fieldset>
+          <button class="primary" type="submit">
+            코스 계산하기 <span aria-hidden="true">↗</span>
+          </button>
+          <p id="msg" role="status"></p>
+        </form>
+        <section class="results" aria-label="추천 결과">
+          <div class="card mapcard">
+            <div class="maphead">
+              <div>
+                <span class="over">백트래킹 추천</span>
+                <h2 id="routeTitle">추천 동선</h2>
+              </div>
+              <span id="goal-tag" class="tag"></span>
+            </div>
+            <div class="mapbox">
+              <canvas
+                id="map"
+                aria-label="선택한 출발점과 방문 장소의 보행 경로 지도"
+              ></canvas>
+              <div class="maptools">
+                <button
+                  type="button"
+                  id="plus"
+                  data-map-action="in"
+                  aria-label="지도 확대"
+                >
+                  +</button
+                ><button
+                  type="button"
+                  id="minus"
+                  data-map-action="out"
+                  aria-label="지도 축소"
+                >
+                  −</button
+                ><button
+                  type="button"
+                  id="fit"
+                  data-map-action="fit"
+                  aria-label="경로 전체 보기"
+                >
+                  ⌖
+                </button>
+              </div>
+              <div class="credit">
+                ©
+                <a
+                  href="https://www.openstreetmap.org/copyright"
+                  target="_blank"
+                  rel="noopener"
+                  >OpenStreetMap 기여자</a
+                >
+              </div>
+            </div>
+            <div class="metrics" id="metrics"></div>
+          </div>
+          <div class="card schedule" id="schedule" aria-live="polite"></div>
+          <details class="card comparison" id="comparison">
+            <summary>
+              <span>전략 비교</span><small>그리디 · 백트래킹</small>
+            </summary>
+            <div class="comparison-body">
+              <p id="comparisonInput" class="summaryline"></p>
+              <p id="comparisonFinding" class="finding"></p>
+              <table class="strategy-table">
+                <caption class="visually">
+                  같은 조건에서 계산한 두 전략의 결과
+                </caption>
+                <colgroup>
+                  <col class="row-label" />
+                  <col />
+                  <col />
+                </colgroup>
+                <thead>
+                  <tr>
+                    <th scope="col">비교 항목</th>
+                    <th scope="col">그리디</th>
+                    <th scope="col">백트래킹</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">방문 순서</th>
+                    <td id="greedyStops"></td>
+                    <td id="optimalStops"></td>
+                  </tr>
+                  <tr id="comparisonMaps">
+                    <th scope="row">도보 동선</th>
+                    <td>
+                      <canvas
+                        data-overview
+                        id="greedyMap"
+                        aria-label="그리디 경로 지도"
+                      ></canvas>
+                    </td>
+                    <td>
+                      <canvas
+                        data-overview
+                        id="optimalMap"
+                        aria-label="백트래킹 경로 지도"
+                      ></canvas>
+                    </td>
+                  </tr>
+                </tbody>
+                <tbody id="comparisonMetrics"></tbody>
+              </table>
+              <p class="comparison-note">
+                후보 검토는 다음 장소의 방문 가능 여부를 검사한 횟수야.
+                실행시간은 공통 정렬과 도보 경로 계산을 마친 뒤 각 전략의 탐색과
+                기록에 걸린 시간이야.
+              </p>
+              <small
+                >지도 ©
+                <a
+                  href="https://www.openstreetmap.org/copyright"
+                  target="_blank"
+                  rel="noopener"
+                  >OpenStreetMap 기여자</a
+                ></small
+              >
+            </div>
+          </details>
+        </section>
+      </div>
+      <details class="drawer" id="analysis">
+        <summary>알고리즘 탐색 과정</summary>
+        <div id="analysisBody"></div>
+      </details>
+      <details class="drawer" id="catalog">
+        <summary>후보 장소와 데이터 출처</summary>
+        <div id="dataBody"></div>
+      </details>
+    </main>
+    <dialog id="originDialog" aria-labelledby="dialogTitle">
+      <div class="dialog-top">
+        <div>
+          <span class="over" id="dialogRegion"></span>
+          <h2 id="dialogTitle"></h2>
+        </div>
+        <button type="button" class="close" id="closeDialog" aria-label="닫기">
+          ×
+        </button>
+      </div>
+      <section id="listPicker">
+        <label for="placeQuery" class="field">장소 이름 또는 주소</label
+        ><input
+          type="search"
+          id="placeQuery"
+          placeholder="예: 가게 이름, 도로명"
+          autocomplete="off"
+        />
+        <div id="placeList" class="place-list"></div>
+      </section>
+      <section id="roadPicker" hidden>
+        <p>
+          초록색 길을 누르면 출발 핀이 표시돼요. 지도를 끌어 이동할 수 있어요.
+        </p>
+        <div class="mapbox pickbox">
+          <canvas id="pickMap" aria-label="출발점 선택 지도"></canvas>
+          <div class="maptools">
+            <button
+              type="button"
+              data-map-action="in"
+              aria-label="선택 지도 확대"
+            >
+              +</button
+            ><button
+              type="button"
+              data-map-action="out"
+              aria-label="선택 지도 축소"
+            >
+              −</button
+            ><button
+              type="button"
+              data-map-action="fit"
+              aria-label="동네 전체 보기"
+            >
+              ⌖
+            </button>
+          </div>
+          <div class="credit">
+            ©
+            <a
+              href="https://www.openstreetmap.org/copyright"
+              target="_blank"
+              rel="noopener"
+              >OpenStreetMap 기여자</a
+            >
+          </div>
+        </div>
+        <div class="confirm-row">
+          <output id="snapInfo" aria-live="polite"
+            >출발할 길을 선택해 줘.</output
+          ><button type="button" class="confirm-pin" id="confirmPin" disabled>
+            여기서 출발
+          </button>
+        </div>
+      </section>
+    </dialog>
+    <script>
+      /*__DATA__*/
+    </script>
+    <script>
+      /*__PLANNER__*/
+    </script>
+    <script>
+      /*__UI__*/
+    </script>
+  </body>
+</html>

@@ -1,0 +1,225 @@
+{
+  "station": {
+    "name": "경복궁역",
+    "id": "317",
+    "line": 3,
+    "lat": 37.575844,
+    "lon": 126.973576,
+    "asOf": "2025-08-14",
+    "node": 3653,
+    "snap": 0.9
+  },
+  "places": [
+    {
+      "name": "토속촌삼계탕",
+      "cat": "food",
+      "price": 20000,
+      "unit": "토속촌 삼계탕",
+      "priceUrl": "https://www.tabling.co.kr/place/677cc7a366de5f06987516d2",
+      "hoursUrl": "https://www.tabling.co.kr/place/677cc7a366de5f06987516d2",
+      "weekday": [
+        [
+          600,
+          1320
+        ]
+      ],
+      "weekend": [
+        [
+          600,
+          1320
+        ]
+      ],
+      "duration": 60,
+      "hours": "10:00-22:00",
+      "rest": "공개 자료에 기재된 정기 휴무 없음",
+      "id": "MA010120220804906918",
+      "shopId": "MA010120220804906918",
+      "shopName": "토속촌삼계탕",
+      "shopClass": "국/탕/찌개류",
+      "lat": 37.5776076349049,
+      "lon": 126.971630353603,
+      "address": "서울특별시 종로구 자하문로5길 5",
+      "node": 3654,
+      "snap": 12.0
+    },
+    {
+      "name": "체부동잔치집 본점",
+      "cat": "food",
+      "price": 5000,
+      "unit": "잔치국수 소",
+      "priceUrl": "https://matzip.danohub.com/restaurant/chebu-dong-janchi-jip-seafood-pajeon-noodles/",
+      "hoursUrl": "https://matzip.danohub.com/restaurant/chebu-dong-janchi-jip-seafood-pajeon-noodles/",
+      "weekday": [
+        [
+          660,
+          1350
+        ]
+      ],
+      "weekend": [
+        [
+          660,
+          1350
+        ]
+      ],
+      "duration": 60,
+      "hours": "11:00-22:30",
+      "rest": "공개 자료에 기재된 정기 휴무 없음",
+      "id": "MA010120220800631788",
+      "shopId": "MA010120220800631788",
+      "shopName": "체부동잔치집",
+      "shopClass": "국수/칼국수",
+      "lat": 37.5765534389377,
+      "lon": 126.971494907204,
+      "address": "서울특별시 종로구 자하문로1길 16",
+      "node": 3655,
+      "snap": 5.5
+    },
+    {
+      "name": "폴키",
+      "cat": "cafe",
+      "price": 5000,
+      "unit": "아메리카노",
+      "priceUrl": "https://polle.com/place/4DZ8vZ/%ED%8F%B4%ED%82%A4",
+      "hoursUrl": "https://www.diningcode.com/profile.php?rid=J2ounExvDt3x",
+      "weekday": [
+        [
+          660,
+          1320
+        ]
+      ],
+      "weekend": [
+        [
+          660,
+          1320
+        ]
+      ],
+      "duration": 60,
+      "hours": "11:00-22:00",
+      "rest": "공개 자료에 기재된 정기 휴무 없음",
+      "id": "MA010120220807149544",
+      "shopId": "MA010120220807149544",
+      "shopName": "폴키",
+      "shopClass": "카페",
+      "lat": 37.5765077019105,
+      "lon": 126.968777999333,
+      "address": "서울특별시 종로구 사직로9길 6",
+      "node": 3656,
+      "snap": 12.8
+    },
+    {
+      "name": "서촌 스코프",
+      "cat": "cafe",
+      "price": 3700,
+      "unit": "버터스콘 1개",
+      "priceUrl": "https://www.tabling.co.kr/place/677ccb3b66de5f06987ce1a5",
+      "hoursUrl": "https://www.tabling.co.kr/place/677ccb3b66de5f06987ce1a5",
+      "weekday": [
+        [
+          510,
+          1200
+        ]
+      ],
+      "weekend": [
+        [
+          510,
+          1200
+        ]
+      ],
+      "duration": 60,
+      "hours": "08:30-20:00",
+      "rest": "공개 자료에 기재된 정기 휴무 없음",
+      "id": "MA010120220811996790",
+      "shopId": "MA010120220811996790",
+      "shopName": "스코프케이크하우스",
+      "shopClass": "빵/도넛",
+      "lat": 37.5803636077781,
+      "lon": 126.967485783169,
+      "address": "서울특별시 종로구 필운대로5가길 31",
+      "node": 3657,
+      "snap": 3.0
+    },
+    {
+      "name": "종로구립 박노수미술관",
+      "cat": "culture",
+      "price": 3000,
+      "unit": "성인 개인 관람",
+      "priceUrl": "https://trip.happynowinfo.com/place/2739454/",
+      "hoursUrl": "https://trip.happynowinfo.com/place/2739454/",
+      "weekday": [
+        [
+          600,
+          1080,
+          1050
+        ]
+      ],
+      "weekend": [
+        [
+          600,
+          1080,
+          1050
+        ]
+      ],
+      "duration": 60,
+      "hours": "10:00-18:00-17:30",
+      "rest": "매주 월요일 / 1월 1일 / 설·추석 연휴",
+      "closedDays": [
+        1
+      ],
+      "closedJan1": true,
+      "holiday": "break",
+      "id": "2739454",
+      "tourId": "2739454",
+      "tourUrl": "https://trip.happynowinfo.com/place/2739454/",
+      "address": "서울특별시 종로구 옥인1길 34 (옥인동)",
+      "lat": 37.5813192086,
+      "lon": 126.9668185499,
+      "node": 3658,
+      "snap": 4.8
+    },
+    {
+      "name": "이상의집",
+      "cat": "culture",
+      "price": 0,
+      "unit": "상설 공간 관람",
+      "priceUrl": "https://www.ktriptips.com/kor/tourspot/3044977",
+      "hoursUrl": "https://trip.happynowinfo.com/place/3044977/",
+      "weekday": [
+        [
+          600,
+          720
+        ],
+        [
+          780,
+          1020
+        ]
+      ],
+      "weekend": [
+        [
+          600,
+          720
+        ],
+        [
+          780,
+          1020
+        ]
+      ],
+      "duration": 60,
+      "hours": "10:00-12:00,13:00-17:00",
+      "rest": "매주 월요일",
+      "closedDays": [
+        1
+      ],
+      "id": "3044977",
+      "tourId": "3044977",
+      "tourUrl": "https://trip.happynowinfo.com/place/3044977/",
+      "address": "서울특별시 종로구 자하문로7길 18 (통인동)",
+      "lat": 37.5786435023,
+      "lon": 126.970863433,
+      "node": 3659,
+      "snap": 9.6
+    }
+  ],
+  "nearby": 698,
+  "seoul": 552422,
+  "checked": "2026-12-11"
+}

@@ -1,0 +1,425 @@
+{
+  "station": {
+    "name": "성수역",
+    "id": "211",
+    "line": 2,
+    "lat": 37.544628,
+    "lon": 127.055983,
+    "asOf": "2025-08-14",
+    "node": 924,
+    "snap": 4.9
+  },
+  "places": [
+    {
+      "id": "2894728",
+      "name": "탐광",
+      "cat": "food",
+      "price": 15000,
+      "unit": "에비가츠동",
+      "priceUrl": "https://heyyumi.ai/places/1778707941",
+      "weekday": [
+        [
+          690,
+          930
+        ],
+        [
+          990,
+          1260,
+          1230
+        ]
+      ],
+      "weekend": [
+        [
+          690,
+          1260,
+          1230
+        ]
+      ],
+      "duration": 60,
+      "lat": 37.5432277812,
+      "lon": 127.0554341176,
+      "address": "서울특별시 성동구 연무장5가길 26 (성수동2가)",
+      "hours": "11:30~21:00\n준비시간(평일) 15:30~16:30\n마지막 주문 20:30",
+      "rest": "1월 1일 / 설·추석 연휴",
+      "tourId": "2894728",
+      "hoursUrl": "https://trip.happynowinfo.com/place/2894728/",
+      "holiday": "break",
+      "closedJan1": true,
+      "node": 925,
+      "snap": 4.5
+    },
+    {
+      "id": "2900247",
+      "name": "메이플탑",
+      "cat": "food",
+      "price": 17000,
+      "unit": "아메리칸 브렉퍼스트",
+      "priceUrl": "https://www.diningcode.com/profile.php?rid=Mwx2QHcLyJhZ",
+      "weekday": [
+        [
+          540,
+          1080,
+          1050
+        ]
+      ],
+      "weekend": [
+        [
+          540,
+          1080,
+          1050
+        ]
+      ],
+      "duration": 60,
+      "lat": 37.5416279914,
+      "lon": 127.0567923725,
+      "address": "서울특별시 성동구 성수이로14길 14 (주)대명케미칼",
+      "hours": "09:00~18:00 (라스트오더 17:30)",
+      "rest": "연중무휴",
+      "tourId": "2900247",
+      "hoursUrl": "https://trip.happynowinfo.com/place/2900247/",
+      "node": 926,
+      "snap": 1.8
+    },
+    {
+      "id": "2837198",
+      "name": "소문난성수감자탕 별관",
+      "cat": "food",
+      "price": 12000,
+      "unit": "감자국식사 일반",
+      "priceUrl": "https://eatrank.co.kr/매장/소문난성수감자탕-별관",
+      "weekday": [
+        [
+          0,
+          1440
+        ]
+      ],
+      "weekend": [
+        [
+          0,
+          1440
+        ]
+      ],
+      "duration": 60,
+      "lat": 37.5430527872,
+      "lon": 127.0546230858,
+      "address": "서울특별시 성동구 연무장7길 4 해피드림",
+      "hours": "상시 개방",
+      "rest": "연중무휴",
+      "tourId": "2837198",
+      "hoursUrl": "https://trip.happynowinfo.com/place/2837198/",
+      "node": 927,
+      "snap": 17.3
+    },
+    {
+      "id": "2707938",
+      "name": "성수동 대림창고 갤러리",
+      "cat": "cafe",
+      "price": 6500,
+      "unit": "아메리카노",
+      "priceUrl": "https://polle.com/place/3sFKT9/대림창고",
+      "weekday": [
+        [
+          660,
+          1320
+        ]
+      ],
+      "weekend": [
+        [
+          660,
+          1320
+        ]
+      ],
+      "duration": 60,
+      "lat": 37.54163866784,
+      "lon": 127.056644130739,
+      "address": "서울특별시 성동구 성수이로 78",
+      "hours": "11:00~22:00",
+      "rest": "명절당일 휴무",
+      "tourId": "2707938",
+      "hoursUrl": "https://trip.happynowinfo.com/place/2707938/",
+      "holiday": "day",
+      "shopId": "MA010120220812594063",
+      "shopName": "성수동대림창고갤러리",
+      "shopClass": "카페",
+      "node": 928,
+      "snap": 11.0
+    },
+    {
+      "id": "2900364",
+      "name": "마를리",
+      "cat": "cafe",
+      "price": 5000,
+      "unit": "아메리카노",
+      "priceUrl": "https://cafe.ambitstock.com/seongsu/cafe/마를리/",
+      "weekday": [
+        [
+          540,
+          1380
+        ]
+      ],
+      "weekend": [
+        [
+          540,
+          1380
+        ]
+      ],
+      "duration": 60,
+      "lat": 37.5428018534319,
+      "lon": 127.054744019738,
+      "address": "서울특별시 성동구 연무장길 47",
+      "hours": "09:00~23:00",
+      "rest": "연중무휴",
+      "tourId": "2900364",
+      "hoursUrl": "https://trip.happynowinfo.com/place/2900364/",
+      "shopId": "MA010120220808041684",
+      "shopName": "디에즈마를리",
+      "shopClass": "카페",
+      "node": 929,
+      "snap": 21.1
+    },
+    {
+      "id": "2899272",
+      "name": "업사이드커피",
+      "cat": "cafe",
+      "price": 4800,
+      "unit": "아메리카노",
+      "priceUrl": "https://polle.com/place/4gTV3Q/업사이드%20커피",
+      "weekday": [
+        [
+          480,
+          1260
+        ]
+      ],
+      "weekend": [
+        [
+          540,
+          1260
+        ]
+      ],
+      "duration": 60,
+      "lat": 37.5420074572887,
+      "lon": 127.057923038938,
+      "address": "서울특별시 성동구 연무장13길 3",
+      "hours": "평일 08:00~21:00\n주말 09:00~21:00",
+      "rest": "연중무휴",
+      "tourId": "2899272",
+      "hoursUrl": "https://trip.happynowinfo.com/place/2899272/",
+      "shopId": "MA010120220811878847",
+      "shopName": "업.사이드",
+      "shopClass": "카페",
+      "node": 930,
+      "snap": 24.6
+    },
+    {
+      "id": "2900599",
+      "name": "러프러프",
+      "cat": "cafe",
+      "price": 5300,
+      "unit": "아메리카노",
+      "priceUrl": "https://hongsi.io/place/p/8b5c3c7f-ebd8-475d-9601-16372a35d4e1",
+      "weekday": [
+        [
+          660,
+          1320,
+          1290
+        ]
+      ],
+      "weekend": [
+        [
+          720,
+          1380,
+          1350
+        ]
+      ],
+      "duration": 60,
+      "lat": 37.5417009561269,
+      "lon": 127.058250944252,
+      "address": "서울특별시 성동구 연무장길 81",
+      "hours": "평일 11:00~22:00 (라스트오더 21:30)\n주말 12:00~23:00 (라스트오더 22:30)",
+      "rest": "연중무휴",
+      "tourId": "2900599",
+      "hoursUrl": "https://trip.happynowinfo.com/place/2900599/",
+      "shopId": "MA010120220810431803",
+      "shopName": "러프러프",
+      "shopClass": "카페",
+      "node": 931,
+      "snap": 14.0
+    },
+    {
+      "id": "2938669",
+      "name": "맥파이앤타이거 성수티룸",
+      "cat": "cafe",
+      "price": 8000,
+      "unit": "잭살차",
+      "priceUrl": "https://places.walkersmind.com/p/1492088819",
+      "weekday": [
+        [
+          660,
+          1290
+        ]
+      ],
+      "weekend": [
+        [
+          660,
+          1290
+        ]
+      ],
+      "duration": 60,
+      "lat": 37.5436467207,
+      "lon": 127.0565888217,
+      "address": "서울특별시 성동구 성수이로 97 (성수동2가)",
+      "hours": "11:00~21:30",
+      "rest": "연중무휴",
+      "tourId": "2938669",
+      "hoursUrl": "https://trip.happynowinfo.com/place/2938669/",
+      "node": 932,
+      "snap": 10.9
+    },
+    {
+      "id": "2745594",
+      "name": "성수연방",
+      "cat": "culture",
+      "price": 0,
+      "unit": "공용 공간 관람 · 구매 별도",
+      "priceUrl": "https://place.reopt.ai/places/seongsu-federation",
+      "weekday": [
+        [
+          600,
+          1320
+        ]
+      ],
+      "weekend": [
+        [
+          600,
+          1320
+        ]
+      ],
+      "duration": 60,
+      "lat": 37.5417140944,
+      "lon": 127.0568784737,
+      "address": "서울특별시 성동구 성수이로14길 14",
+      "hours": "10:00~22:00",
+      "rest": "별도 공지 확인",
+      "tourId": "2745594",
+      "hoursUrl": "https://trip.happynowinfo.com/place/2745594/",
+      "node": 933,
+      "snap": 6.0
+    },
+    {
+      "id": "2722936",
+      "name": "아모레 성수",
+      "cat": "culture",
+      "price": 0,
+      "unit": "자유 입장 · 유료 체험 별도",
+      "priceUrl": "https://issuemoa.co.kr/places/seongsu-amore-seongsu",
+      "weekday": [
+        [
+          630,
+          1230
+        ]
+      ],
+      "weekend": [
+        [
+          630,
+          1230
+        ]
+      ],
+      "duration": 60,
+      "lat": 37.5446026871,
+      "lon": 127.0590698587,
+      "address": "서울특별시 성동구 아차산로11길 7",
+      "hours": "10:30~20:30",
+      "rest": "매주 월요일 / 설·추석 당일",
+      "tourId": "2722936",
+      "hoursUrl": "https://trip.happynowinfo.com/place/2722936/",
+      "closedDays": [
+        1
+      ],
+      "holiday": "day",
+      "node": 934,
+      "snap": 30.2
+    },
+    {
+      "id": "2850356",
+      "name": "리얼월드 성수",
+      "cat": "culture",
+      "price": 15000,
+      "unit": "우당탕 AS센터 게임 1개",
+      "priceUrl": "https://roome.kr/themes/52be1b1c-6240-40c4-9831-35fb9e26cbea",
+      "weekday": [
+        [
+          540,
+          1200
+        ]
+      ],
+      "weekend": [
+        [
+          660,
+          1200
+        ]
+      ],
+      "duration": 30,
+      "lat": 37.5421784074757,
+      "lon": 127.058409730311,
+      "address": "서울특별시 성동구 연무장13길 8",
+      "hours": "평일 09:00~20:00- 주말 11:00~20:00",
+      "rest": "연중무휴",
+      "tourId": "2850356",
+      "hoursUrl": "https://trip.happynowinfo.com/place/2850356/",
+      "shopId": "MA0106202501A1583454",
+      "shopName": "리얼월드성수",
+      "shopClass": "백반/한정식",
+      "node": 935,
+      "snap": 9.6
+    },
+    {
+      "id": "shop-main",
+      "name": "소문난성수감자탕 본점",
+      "cat": "food",
+      "price": 12000,
+      "unit": "감자국식사 일반",
+      "priceUrl": "https://delistationkorea.com/seongsu-gamjatang-somunnan/",
+      "weekday": [
+        [
+          0,
+          1440
+        ]
+      ],
+      "weekend": [
+        [
+          0,
+          1440
+        ]
+      ],
+      "duration": 60,
+      "hours": "24시간",
+      "rest": "연중무휴",
+      "hoursUrl": "https://korean.visitseoul.net/restaurants/SeongsuGamjatang/KOPlceoxk",
+      "shopId": "MA0101202411A0189510",
+      "shopName": "소문난성수감자탕",
+      "shopClass": "국/탕/찌개류",
+      "address": "서울특별시 성동구 연무장길 45",
+      "lat": 37.5428651011028,
+      "lon": 127.054359341285,
+      "node": 936,
+      "snap": 5.5
+    }
+  ],
+  "seoul": 552422,
+  "nearby": 1394,
+  "checked": "2026-12-11",
+  "excluded": [
+    [
+      "뚝도청춘시장",
+      "점포마다 영업시간과 가격이 다름"
+    ],
+    [
+      "에스팩토리",
+      "행사별 운영시간·입장료 확인 필요"
+    ],
+    [
+      "성수동 카페거리",
+      "거리 내 개별 매장별로 운영시간이 다름"
+    ]
+  ]
+}

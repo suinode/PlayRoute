@@ -1,0 +1,227 @@
+{
+  "station": {
+    "name": "잠실역",
+    "id": "216",
+    "line": 2,
+    "lat": 37.513305,
+    "lon": 127.100129,
+    "asOf": "2025-08-14",
+    "node": 1994,
+    "snap": 2.0
+  },
+  "places": [
+    {
+      "name": "다운타우너 잠실",
+      "cat": "food",
+      "price": 14800,
+      "unit": "다운타우너 버거 세트",
+      "priceUrl": "https://www.diningcode.com/profile.php?rid=jiLFueQwm511",
+      "hoursUrl": "https://superchart.com/ko/stores/downtowner-jamsil/",
+      "weekday": [
+        [
+          660,
+          1260,
+          1200
+        ]
+      ],
+      "weekend": [
+        [
+          660,
+          1260,
+          1200
+        ]
+      ],
+      "duration": 60,
+      "hours": "11:00-21:00-20:00",
+      "rest": "공개 자료에 기재된 정기 휴무 없음",
+      "id": "MA0106202401A0397913",
+      "shopId": "MA0106202401A0397913",
+      "shopName": "다운타우너잠실",
+      "shopClass": "경양식",
+      "lat": 37.5090472182926,
+      "lon": 127.110648910047,
+      "address": "서울특별시 송파구 백제고분로45길 3",
+      "node": 1995,
+      "snap": 11.7
+    },
+    {
+      "name": "멘야하나비 송파본점",
+      "cat": "food",
+      "price": 12000,
+      "unit": "마제소바",
+      "priceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EB%A9%98%EC%95%BC%ED%95%98%EB%82%98%EB%B9%84-%EC%86%A1%ED%8C%8C%EB%B3%B8%EC%A0%90",
+      "hoursUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EB%A9%98%EC%95%BC%ED%95%98%EB%82%98%EB%B9%84-%EC%86%A1%ED%8C%8C%EB%B3%B8%EC%A0%90",
+      "weekday": [
+        [
+          690,
+          870
+        ],
+        [
+          1050,
+          1260,
+          1230
+        ]
+      ],
+      "weekend": [
+        [
+          690,
+          870
+        ],
+        [
+          1050,
+          1260,
+          1230
+        ]
+      ],
+      "duration": 60,
+      "hours": "11:30-14:30,17:30-21:00-20:30",
+      "rest": "월요일",
+      "closedDays": [
+        1
+      ],
+      "lastOrderUrl": "https://www.diningcode.com/profile.php?rid=wcS33zfGFmUa",
+      "id": "MA010120220811564494",
+      "shopId": "MA010120220811564494",
+      "shopName": "멘야하나비",
+      "shopClass": "김밥/만두/분식",
+      "lat": 37.510915002207,
+      "lon": 127.107722220902,
+      "address": "서울특별시 송파구 백제고분로45길 38",
+      "node": 1996,
+      "snap": 9.5
+    },
+    {
+      "name": "진저베어",
+      "cat": "cafe",
+      "price": 5000,
+      "unit": "아메리카노",
+      "priceUrl": "https://hongsi.io/place/p/01eb0006-0e54-4144-981f-793eb93433bf",
+      "hoursUrl": "https://hongsi.io/place/p/01eb0006-0e54-4144-981f-793eb93433bf",
+      "weekday": [
+        [
+          720,
+          1260
+        ]
+      ],
+      "weekend": [
+        [
+          720,
+          1260
+        ]
+      ],
+      "duration": 60,
+      "hours": "12:00-21:00",
+      "rest": "공개 자료에 기재된 정기 휴무 없음",
+      "id": "MA0101202603A0000819",
+      "shopId": "MA0101202603A0000819",
+      "shopName": "진저베어",
+      "shopClass": "경양식",
+      "lat": 37.5090970678053,
+      "lon": 127.105400990897,
+      "address": "서울특별시 송파구 백제고분로41길 43-7",
+      "node": 1997,
+      "snap": 8.5
+    },
+    {
+      "name": "이월로스터스 송파점",
+      "cat": "cafe",
+      "price": 6800,
+      "unit": "4월 크림라떼",
+      "priceUrl": "https://www.tabling.co.kr/place/677ccb3e66de5f06987ce74d",
+      "hoursUrl": "https://www.tabling.co.kr/place/677ccb3e66de5f06987ce74d",
+      "weekday": [
+        [
+          600,
+          1320
+        ]
+      ],
+      "weekend": [
+        [
+          600,
+          1320
+        ]
+      ],
+      "duration": 60,
+      "hours": "10:00-22:00",
+      "rest": "공개 자료에 기재된 정기 휴무 없음",
+      "id": "MA010120220800606969",
+      "shopId": "MA010120220800606969",
+      "shopName": "이월로스터스",
+      "shopClass": "카페",
+      "lat": 37.5096785225504,
+      "lon": 127.110005148167,
+      "address": "서울특별시 송파구 백제고분로45길 14",
+      "node": 1998,
+      "snap": 9.6
+    },
+    {
+      "name": "석촌호수 서호 송파나루길",
+      "cat": "culture",
+      "price": 0,
+      "unit": "공공 보행공간 자유 산책",
+      "priceUrl": "https://trip.happynowinfo.com/place/754052/",
+      "hoursUrl": "https://trip.happynowinfo.com/place/754052/",
+      "weekday": [
+        [
+          0,
+          1440
+        ]
+      ],
+      "weekend": [
+        [
+          0,
+          1440
+        ]
+      ],
+      "duration": 60,
+      "hours": "00:00-24:00",
+      "rest": "연중무휴",
+      "id": "754052",
+      "tourId": "754052",
+      "tourUrl": "https://trip.happynowinfo.com/place/754052/",
+      "address": "서울특별시 송파구 잠실동",
+      "lat": 37.5075675,
+      "lon": 127.101001,
+      "tourLat": 37.507916,
+      "tourLon": 127.098944,
+      "coordinateUrl": "https://www.openstreetmap.org/node/879294385",
+      "anchorNote": "서호 남쪽 송파나루길의 보행로 노드. 관광정보의 장소 대표 좌표는 tourLat, tourLon에 보관",
+      "node": 1999,
+      "snap": 0.0
+    },
+    {
+      "name": "송리단길",
+      "cat": "culture",
+      "price": 0,
+      "unit": "공공 보행공간 자유 산책",
+      "priceUrl": "https://trip.happynowinfo.com/place/2994877/",
+      "hoursUrl": "https://trip.happynowinfo.com/place/2994877/",
+      "weekday": [
+        [
+          0,
+          1440
+        ]
+      ],
+      "weekend": [
+        [
+          0,
+          1440
+        ]
+      ],
+      "duration": 60,
+      "hours": "00:00-24:00",
+      "rest": "연중무휴",
+      "id": "2994877",
+      "tourId": "2994877",
+      "tourUrl": "https://trip.happynowinfo.com/place/2994877/",
+      "address": "서울특별시 송파구 백제고분로43길 23",
+      "lat": 37.509084647,
+      "lon": 127.1082207657,
+      "node": 2000,
+      "snap": 9.8
+    }
+  ],
+  "nearby": 1837,
+  "seoul": 552422,
+  "checked": "2026-12-11"
+}

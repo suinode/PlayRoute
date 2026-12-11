@@ -1,0 +1,225 @@
+{
+  "station": {
+    "name": "홍대입구역",
+    "id": "239",
+    "line": 2,
+    "lat": 37.556748,
+    "lon": 126.923643,
+    "asOf": "2025-08-14",
+    "node": 2824,
+    "snap": 7.8
+  },
+  "places": [
+    {
+      "name": "툭툭누들타이",
+      "cat": "food",
+      "price": 14000,
+      "unit": "팟타이꿍",
+      "priceUrl": "https://polle.com/place/3P8Oon/%ED%88%AD%ED%88%AD%20%EB%88%84%EB%93%A4%ED%83%80%EC%9D%B4",
+      "hoursUrl": "https://ktourmap.com/spotDetails.jsp?contentId=1906858",
+      "weekday": [
+        [
+          690,
+          930,
+          890
+        ],
+        [
+          1020,
+          1260,
+          1220
+        ]
+      ],
+      "weekend": [
+        [
+          690,
+          930,
+          890
+        ],
+        [
+          1020,
+          1260,
+          1220
+        ]
+      ],
+      "duration": 60,
+      "hours": "11:30-15:30-14:50,17:00-21:00-20:20",
+      "rest": "수요일",
+      "closedDays": [
+        3
+      ],
+      "tourId": "1906858",
+      "tourUrl": "https://ktourmap.com/spotDetails.jsp?contentId=1906858",
+      "id": "MA010120220800253043",
+      "shopId": "MA010120220800253043",
+      "shopName": "툭툭누들타이주",
+      "shopClass": "베트남식 전문",
+      "lat": 37.5651889207895,
+      "lon": 126.924050794269,
+      "address": "서울특별시 마포구 성미산로 161-8",
+      "node": 2825,
+      "snap": 8.4
+    },
+    {
+      "name": "감나무집기사식당",
+      "cat": "food",
+      "price": 13000,
+      "unit": "돼지불고기",
+      "priceUrl": "https://matzip.danohub.com/restaurant/gamnamujip-gisa-sikdang/",
+      "hoursUrl": "https://matzip.danohub.com/restaurant/gamnamujip-gisa-sikdang/",
+      "weekday": [
+        [
+          0,
+          1440
+        ]
+      ],
+      "weekend": [
+        [
+          0,
+          1440
+        ]
+      ],
+      "duration": 60,
+      "hours": "00:00-24:00",
+      "rest": "공개 자료에 기재된 정기 휴무 없음",
+      "id": "MA010120220808558312",
+      "shopId": "MA010120220808558312",
+      "shopName": "감나무집",
+      "shopClass": "백반/한정식",
+      "lat": 37.5618988839187,
+      "lon": 126.921903655455,
+      "address": "서울특별시 마포구 연남로 25",
+      "node": 2826,
+      "snap": 16.3
+    },
+    {
+      "name": "테일러커피 연남1호점",
+      "cat": "cafe",
+      "price": 7000,
+      "unit": "크림모카",
+      "priceUrl": "https://www.tabling.co.kr/place/677ccb1166de5f06987c916c",
+      "hoursUrl": "https://www.tabling.co.kr/place/677ccb1166de5f06987c916c",
+      "weekday": [
+        [
+          600,
+          1290
+        ]
+      ],
+      "weekend": [
+        [
+          600,
+          1290
+        ]
+      ],
+      "duration": 60,
+      "hours": "10:00-21:30",
+      "rest": "공개 자료에 기재된 정기 휴무 없음",
+      "id": "MA010120220806828137",
+      "shopId": "MA010120220806828137",
+      "shopName": "테일러커피",
+      "shopClass": "카페",
+      "lat": 37.5631000950659,
+      "lon": 126.926395842444,
+      "address": "서울특별시 마포구 성미산로 189",
+      "node": 2827,
+      "snap": 8.3
+    },
+    {
+      "name": "카페 레이어드 연남점",
+      "cat": "cafe",
+      "price": 5500,
+      "unit": "아메리카노",
+      "priceUrl": "https://www.diningcode.com/profile.php?rid=wG2en5p832Ua",
+      "hoursUrl": "https://korean.visitseoul.net/mapo-aroundx/cafe-layered/KOP74gju2",
+      "weekday": [
+        [
+          600,
+          1320
+        ]
+      ],
+      "weekend": [
+        [
+          600,
+          1320
+        ]
+      ],
+      "duration": 60,
+      "hours": "10:00-22:00",
+      "rest": "공개 자료에 기재된 정기 휴무 없음",
+      "id": "MA0101202406A0599328",
+      "shopId": "MA0101202406A0599328",
+      "shopName": "레이어드연남",
+      "shopClass": "빵/도넛",
+      "lat": 37.5649998063262,
+      "lon": 126.924198130383,
+      "address": "서울특별시 마포구 성미산로 161-4",
+      "node": 2828,
+      "snap": 13.4
+    },
+    {
+      "name": "연남동 공방거리",
+      "cat": "culture",
+      "price": 0,
+      "unit": "공공 보행공간 자유 산책",
+      "priceUrl": "https://trip.happynowinfo.com/place/2500201/",
+      "hoursUrl": "https://trip.happynowinfo.com/place/2500201/",
+      "weekday": [
+        [
+          0,
+          1440
+        ]
+      ],
+      "weekend": [
+        [
+          0,
+          1440
+        ]
+      ],
+      "duration": 60,
+      "hours": "00:00-24:00",
+      "rest": "연중무휴",
+      "id": "2500201",
+      "tourId": "2500201",
+      "tourUrl": "https://trip.happynowinfo.com/place/2500201/",
+      "address": "서울특별시 마포구 성미산로28길 18",
+      "lat": 37.5623009774,
+      "lon": 126.9236205874,
+      "node": 2829,
+      "snap": 8.2
+    },
+    {
+      "name": "경의선숲길 연남동 구간",
+      "cat": "culture",
+      "price": 0,
+      "unit": "공원 자유 산책",
+      "priceUrl": "https://harugil.com/ko/places/gyeongui-line-forest-park",
+      "hoursUrl": "https://harugil.com/ko/places/gyeongui-line-forest-park",
+      "weekday": [
+        [
+          0,
+          1440
+        ]
+      ],
+      "weekend": [
+        [
+          0,
+          1440
+        ]
+      ],
+      "duration": 60,
+      "hours": "00:00-24:00",
+      "rest": "연중 개방",
+      "id": "park-yeonnam",
+      "address": "서울특별시 마포구 연남동 경의선숲길",
+      "lat": 37.56334,
+      "lon": 126.9213699,
+      "coordinateUrl": "https://www.openstreetmap.org/node/12573687136",
+      "infoUrl": "https://korean.visitseoul.net/nature/경의선-숲길/KOP037160",
+      "anchorNote": "연남동 구간의 OSM 명칭 표식 부근 보행로를 방문 지점으로 사용",
+      "node": 2830,
+      "snap": 1.7
+    }
+  ],
+  "nearby": 1331,
+  "seoul": 552422,
+  "checked": "2026-12-11"
+}

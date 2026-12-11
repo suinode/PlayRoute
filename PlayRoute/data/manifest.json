@@ -1,0 +1,202 @@
+{
+  "version": "3.0",
+  "checked": "2026-12-11",
+  "bboxOrder": [
+    "west",
+    "south",
+    "east",
+    "north"
+  ],
+  "snapLimitMeters": 75,
+  "walkingSpeedKmh": 4,
+  "shopSnapshot": "2026-09-30",
+  "stationSnapshot": "2025-08-14",
+  "regions": [
+    {
+      "id": "seongsu",
+      "label": "성수",
+      "bbox": [
+        127.047,
+        37.5375,
+        127.064,
+        37.55
+      ],
+      "station": "성수역",
+      "stationId": "211",
+      "shopFilter": "성동구 음식업, 성수역 중심 반경 850m (원본 v2 표본)",
+      "shops": 1394,
+      "places": 12,
+      "categories": {
+        "food": 4,
+        "cafe": 5,
+        "culture": 3
+      },
+      "nodes": 950,
+      "edges": 1197,
+      "startEdges": 1172,
+      "shopLinked": 6,
+      "tourLinked": 11,
+      "osmUrl": "https://api.openstreetmap.org/api/0.6/map?bbox=127.047,37.5375,127.064,37.55",
+      "files": {
+        "places": "seongsu/places.json",
+        "graph": "seongsu/graph.json",
+        "shops": "seongsu/shops.csv"
+      }
+    },
+    {
+      "id": "hongdae",
+      "label": "홍대",
+      "bbox": [
+        126.9145,
+        37.547,
+        126.9325,
+        37.5598
+      ],
+      "station": "홍대입구역",
+      "stationId": "239",
+      "shopFilter": "지도 범위 안 서교동·동교동·창전동·상수동의 음식업. 동교동은 위도 37.556748 이하",
+      "shops": 2277,
+      "places": 6,
+      "categories": {
+        "food": 2,
+        "cafe": 2,
+        "culture": 2
+      },
+      "nodes": 2907,
+      "edges": 3413,
+      "startEdges": 3328,
+      "shopLinked": 4,
+      "tourLinked": 2,
+      "osmUrl": "https://api.openstreetmap.org/api/0.6/map?bbox=126.9145,37.547,126.9325,37.5598",
+      "files": {
+        "places": "hongdae/places.json",
+        "graph": "hongdae/graph.json",
+        "shops": "hongdae/shops.csv"
+      }
+    },
+    {
+      "id": "jamsil",
+      "label": "잠실",
+      "bbox": [
+        127.0958,
+        37.5038,
+        127.1147,
+        37.5169
+      ],
+      "station": "잠실역",
+      "stationId": "216",
+      "shopFilter": "잠실역·석촌호수·송리단길을 포함하는 지도 범위 안 음식업",
+      "shops": 1837,
+      "places": 6,
+      "categories": {
+        "food": 2,
+        "cafe": 2,
+        "culture": 2
+      },
+      "nodes": 2007,
+      "edges": 2339,
+      "startEdges": 2198,
+      "shopLinked": 4,
+      "tourLinked": 2,
+      "osmUrl": "https://api.openstreetmap.org/api/0.6/map?bbox=127.0958,37.5038,127.1147,37.5169",
+      "files": {
+        "places": "jamsil/places.json",
+        "graph": "jamsil/graph.json",
+        "shops": "jamsil/shops.csv"
+      }
+    },
+    {
+      "id": "gangnam",
+      "label": "강남",
+      "bbox": [
+        127.0195,
+        37.4903,
+        127.0372,
+        37.5065
+      ],
+      "station": "강남역",
+      "stationId": "222",
+      "shopFilter": "강남역 사거리·역삼동·서초동 인접 상권을 포함하는 지도 범위 안 음식업",
+      "shops": 2803,
+      "places": 6,
+      "categories": {
+        "food": 2,
+        "cafe": 2,
+        "culture": 2
+      },
+      "nodes": 2775,
+      "edges": 3357,
+      "startEdges": 3293,
+      "shopLinked": 4,
+      "tourLinked": 2,
+      "osmUrl": "https://api.openstreetmap.org/api/0.6/map?bbox=127.0195,37.4903,127.0372,37.5065",
+      "files": {
+        "places": "gangnam/places.json",
+        "graph": "gangnam/graph.json",
+        "shops": "gangnam/shops.csv"
+      }
+    },
+    {
+      "id": "yeonnam",
+      "label": "연남",
+      "bbox": [
+        126.914,
+        37.5558,
+        126.9295,
+        37.569
+      ],
+      "station": "홍대입구역",
+      "stationId": "239",
+      "shopFilter": "지도 범위 안 연남동 음식업 및 위도 37.556748 초과인 동교동 음식업",
+      "shops": 1331,
+      "places": 6,
+      "categories": {
+        "food": 2,
+        "cafe": 2,
+        "culture": 2
+      },
+      "nodes": 2838,
+      "edges": 3469,
+      "startEdges": 3418,
+      "shopLinked": 4,
+      "tourLinked": 2,
+      "osmUrl": "https://api.openstreetmap.org/api/0.6/map?bbox=126.914,37.5558,126.9295,37.569",
+      "files": {
+        "places": "yeonnam/places.json",
+        "graph": "yeonnam/graph.json",
+        "shops": "yeonnam/shops.csv"
+      }
+    },
+    {
+      "id": "seochon",
+      "label": "서촌",
+      "bbox": [
+        126.9622,
+        37.574,
+        126.9757,
+        37.5859
+      ],
+      "station": "경복궁역",
+      "stationId": "317",
+      "shopFilter": "지도 범위 안 통인동·체부동·누하동·옥인동·필운동·사직동·통의동·누상동·내자동·적선동·창성동·효자동·인왕동·신교동·궁정동 음식업",
+      "shops": 698,
+      "places": 6,
+      "categories": {
+        "food": 2,
+        "cafe": 2,
+        "culture": 2
+      },
+      "nodes": 3666,
+      "edges": 4008,
+      "startEdges": 3936,
+      "shopLinked": 4,
+      "tourLinked": 2,
+      "osmUrl": "https://api.openstreetmap.org/api/0.6/map?bbox=126.9622,37.574,126.9757,37.5859",
+      "files": {
+        "places": "seochon/places.json",
+        "graph": "seochon/graph.json",
+        "shops": "seochon/shops.csv"
+      }
+    }
+  ]
+}

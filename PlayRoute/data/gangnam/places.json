@@ -1,0 +1,259 @@
+{
+  "station": {
+    "name": "강남역",
+    "id": "222",
+    "line": 2,
+    "lat": 37.497958,
+    "lon": 127.027539,
+    "asOf": "2025-08-14",
+    "node": 2761,
+    "snap": 4.4
+  },
+  "places": [
+    {
+      "name": "강남진해장",
+      "cat": "food",
+      "price": 13000,
+      "unit": "양선지해장국",
+      "priceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EA%B0%95%EB%82%A8%EC%A7%84%ED%95%B4%EC%9E%A5",
+      "hoursUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EA%B0%95%EB%82%A8%EC%A7%84%ED%95%B4%EC%9E%A5",
+      "weekday": [
+        [
+          390,
+          1440
+        ]
+      ],
+      "weekend": [
+        [
+          0,
+          1320
+        ]
+      ],
+      "duration": 60,
+      "hours": "월 06:30~24:00 / 화~토 00:00~24:00 / 일 00:00~22:00",
+      "rest": "공개 자료에 기재된 정기 휴무 없음",
+      "id": "MA010120220806706872",
+      "shopId": "MA010120220806706872",
+      "shopName": "강남진해장",
+      "shopClass": "백반/한정식",
+      "lat": 37.4994907012556,
+      "lon": 127.029256086019,
+      "address": "서울특별시 강남구 테헤란로5길 11",
+      "weekly": [
+        [
+          [
+            0,
+            1320
+          ]
+        ],
+        [
+          [
+            390,
+            1440
+          ]
+        ],
+        [
+          [
+            0,
+            1440
+          ]
+        ],
+        [
+          [
+            0,
+            1440
+          ]
+        ],
+        [
+          [
+            0,
+            1440
+          ]
+        ],
+        [
+          [
+            0,
+            1440
+          ]
+        ],
+        [
+          [
+            0,
+            1440
+          ]
+        ]
+      ],
+      "node": 2762,
+      "snap": 20.6
+    },
+    {
+      "name": "을밀대 강남점",
+      "cat": "food",
+      "price": 16000,
+      "unit": "물냉면",
+      "priceUrl": "https://www.diningcode.com/profile.php?rid=XLwokv3dEb3E",
+      "hoursUrl": "https://www.diningcode.com/profile.php?rid=XLwokv3dEb3E",
+      "weekday": [
+        [
+          660,
+          1290,
+          1260
+        ]
+      ],
+      "weekend": [
+        [
+          660,
+          1290,
+          1260
+        ]
+      ],
+      "duration": 60,
+      "hours": "11:00-21:30-21:00",
+      "rest": "공개 자료에 기재된 정기 휴무 없음",
+      "id": "MA010120220804498327",
+      "shopId": "MA010120220804498327",
+      "shopName": "을밀대",
+      "shopClass": "백반/한정식",
+      "lat": 37.4955440888515,
+      "lon": 127.030068743278,
+      "address": "서울특별시 강남구 테헤란로4길 46",
+      "node": 2763,
+      "snap": 13.0
+    },
+    {
+      "name": "알베르",
+      "cat": "cafe",
+      "price": 6000,
+      "unit": "아메리카노",
+      "priceUrl": "https://hongsi.io/place/p/2c7f623e-70ab-48d2-9deb-d535b020ef9a",
+      "hoursUrl": "https://hongsi.io/place/p/2c7f623e-70ab-48d2-9deb-d535b020ef9a",
+      "weekday": [
+        [
+          600,
+          1380
+        ]
+      ],
+      "weekend": [
+        [
+          600,
+          1380
+        ]
+      ],
+      "duration": 60,
+      "hours": "10:00-23:00",
+      "rest": "공개 자료에 기재된 정기 휴무 없음",
+      "id": "MA010120220806835658",
+      "shopId": "MA010120220806835658",
+      "shopName": "알베르",
+      "shopClass": "카페",
+      "lat": 37.5030499542938,
+      "lon": 127.02810391375,
+      "address": "서울특별시 강남구 강남대로102길 34",
+      "node": 2764,
+      "snap": 17.4
+    },
+    {
+      "name": "에이비카페 강남1호점",
+      "cat": "cafe",
+      "price": 5000,
+      "unit": "아메리카노",
+      "priceUrl": "https://k-coolplace.lyjfsimonero.chatgpt.site/places/real-nat-nov26-ab-cafe-gangnam?lang=ko",
+      "hoursUrl": "https://abcafe.co.kr/ABOUT",
+      "weekday": [
+        [
+          600,
+          1380
+        ]
+      ],
+      "weekend": [
+        [
+          660,
+          1380
+        ]
+      ],
+      "duration": 60,
+      "hours": "평일 10:00-23:00 / 주말 11:00-23:00",
+      "rest": "공개 자료에 기재된 정기 휴무 없음",
+      "id": "MA010120220806905770",
+      "shopId": "MA010120220806905770",
+      "shopName": "에이비카페",
+      "shopClass": "카페",
+      "lat": 37.5029058336409,
+      "lon": 127.027934218729,
+      "address": "서울특별시 강남구 강남대로102길 32",
+      "alternateShopIds": [
+        "MA010120220811630916"
+      ],
+      "node": 2765,
+      "snap": 14.2
+    },
+    {
+      "name": "일상비일상의틈",
+      "cat": "culture",
+      "price": 0,
+      "unit": "상설 공간 자유 관람",
+      "priceUrl": "https://www.knews.or.kr/place/place-c1cd931b2eea442bbfeb6da6/",
+      "hoursUrl": "https://visitgangnam.net/places/dailyteum",
+      "weekday": [
+        [
+          660,
+          1260
+        ]
+      ],
+      "weekend": [
+        [
+          660,
+          1260
+        ]
+      ],
+      "duration": 60,
+      "hours": "11:00-21:00",
+      "rest": "매주 월요일, 전시 교체·특별 휴관은 별도 공지",
+      "closedDays": [
+        1
+      ],
+      "id": "2994661",
+      "tourId": "2994661",
+      "tourUrl": "https://trip.happynowinfo.com/place/2994661/",
+      "address": "서울특별시 강남구 강남대로 426 (역삼동)",
+      "lat": 37.5005866358,
+      "lon": 127.0267708063,
+      "node": 2766,
+      "snap": 10.9
+    },
+    {
+      "name": "역삼개나리공원",
+      "cat": "culture",
+      "price": 0,
+      "unit": "공공 보행공간 자유 산책",
+      "priceUrl": "https://trip.happynowinfo.com/place/2752545/",
+      "hoursUrl": "https://trip.happynowinfo.com/place/2752545/",
+      "weekday": [
+        [
+          0,
+          1440
+        ]
+      ],
+      "weekend": [
+        [
+          0,
+          1440
+        ]
+      ],
+      "duration": 60,
+      "hours": "00:00-24:00",
+      "rest": "연중무휴",
+      "id": "2752545",
+      "tourId": "2752545",
+      "tourUrl": "https://trip.happynowinfo.com/place/2752545/",
+      "address": "서울특별시 강남구 논현로79길 24 (역삼동)",
+      "lat": 37.4976466191,
+      "lon": 127.0362843748,
+      "node": 2767,
+      "snap": 16.2
+    }
+  ],
+  "nearby": 2803,
+  "seoul": 552422,
+  "checked": "2026-12-11"
+}

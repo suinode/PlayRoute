@@ -1,0 +1,251 @@
+{
+  "station": {
+    "name": "홍대입구역",
+    "id": "239",
+    "line": 2,
+    "lat": 37.556748,
+    "lon": 126.923643,
+    "asOf": "2025-08-14",
+    "node": 2894,
+    "snap": 7.8
+  },
+  "places": [
+    {
+      "name": "멘야산다이메 홍대점",
+      "cat": "food",
+      "price": 10000,
+      "unit": "돈코츠라멘",
+      "priceUrl": "https://dinner.ambitstock.com/dinner/hongdae/restaurant/%EB%A9%98%EC%95%BC%EC%82%B0%EB%8B%A4%EC%9D%B4%EB%A9%94%20%ED%99%8D%EB%8C%80%EC%A0%90",
+      "hoursUrl": "https://dinner.ambitstock.com/dinner/hongdae/restaurant/%EB%A9%98%EC%95%BC%EC%82%B0%EB%8B%A4%EC%9D%B4%EB%A9%94%20%ED%99%8D%EB%8C%80%EC%A0%90",
+      "weekday": [
+        [
+          690,
+          1290
+        ]
+      ],
+      "weekend": [
+        [
+          690,
+          1290
+        ]
+      ],
+      "duration": 60,
+      "hours": "11:30-21:30",
+      "rest": "공개 자료에 기재된 정기 휴무 없음",
+      "id": "MA010120220800215887",
+      "shopId": "MA010120220800215887",
+      "shopName": "멘야산다이메",
+      "shopClass": "일식 회/초밥",
+      "lat": 37.553690506039,
+      "lon": 126.921459539063,
+      "address": "서울특별시 마포구 홍익로5안길 24",
+      "node": 2895,
+      "snap": 4.3
+    },
+    {
+      "name": "산띠 서교점",
+      "cat": "food",
+      "price": 13000,
+      "unit": "시금치커리 단품",
+      "priceUrl": "https://www.tabling.co.kr/place/677cc72366de5f06987423b3",
+      "hoursUrl": "https://www.tabling.co.kr/place/677cc72366de5f06987423b3",
+      "weekday": [
+        [
+          660,
+          1320
+        ]
+      ],
+      "weekend": [
+        [
+          660,
+          1320
+        ]
+      ],
+      "duration": 60,
+      "hours": "11:00-22:00",
+      "rest": "공개 자료에 기재된 정기 휴무 없음",
+      "id": "MA010120220800241092",
+      "shopId": "MA010120220800241092",
+      "shopName": "옴산띠",
+      "shopClass": "베트남식 전문",
+      "lat": 37.5555488773161,
+      "lon": 126.925022553534,
+      "address": "서울특별시 마포구 와우산로27길 70",
+      "node": 2896,
+      "snap": 13.2
+    },
+    {
+      "name": "커피랩",
+      "cat": "cafe",
+      "price": 5500,
+      "unit": "매장 아메리카노",
+      "priceUrl": "https://place.tossplace.com/seoul/hongik-univ-station/%EC%BB%A4%ED%94%BC%EB%9E%A9/",
+      "hoursUrl": "https://www.tabling.co.kr/place/677cc72566de5f0698742727",
+      "weekday": [
+        [
+          480,
+          1380
+        ]
+      ],
+      "weekend": [
+        [
+          540,
+          1380
+        ]
+      ],
+      "duration": 60,
+      "hours": "월~토 08:00~23:00 / 일 09:00~23:00",
+      "rest": "공개 자료에 기재된 정기 휴무 없음",
+      "id": "MA010120220800199222",
+      "shopId": "MA010120220800199222",
+      "shopName": "커피랩",
+      "shopClass": "카페",
+      "lat": 37.5549748444066,
+      "lon": 126.929244467398,
+      "address": "서울특별시 마포구 와우산로29길 14",
+      "weekly": [
+        [
+          [
+            540,
+            1380
+          ]
+        ],
+        [
+          [
+            480,
+            1380
+          ]
+        ],
+        [
+          [
+            480,
+            1380
+          ]
+        ],
+        [
+          [
+            480,
+            1380
+          ]
+        ],
+        [
+          [
+            480,
+            1380
+          ]
+        ],
+        [
+          [
+            480,
+            1380
+          ]
+        ],
+        [
+          [
+            480,
+            1380
+          ]
+        ]
+      ],
+      "node": 2897,
+      "snap": 9.4
+    },
+    {
+      "name": "카페 공명 홍대점",
+      "cat": "cafe",
+      "price": 5000,
+      "unit": "아메리카노",
+      "priceUrl": "https://dinner.ambitstock.com/dinner/hongdae/restaurant/%EC%B9%B4%ED%8E%98%EA%B3%B5%EB%AA%85%20%ED%99%8D%EB%8C%80%EC%A0%90",
+      "hoursUrl": "https://www.tabling.co.kr/place/677cd38f66de5f06988bc741",
+      "weekday": [
+        [
+          600,
+          1320
+        ]
+      ],
+      "weekend": [
+        [
+          600,
+          1320
+        ]
+      ],
+      "duration": 60,
+      "hours": "10:00-22:00",
+      "rest": "공개 자료에 기재된 정기 휴무 없음",
+      "id": "MA0101202303A0059090",
+      "shopId": "MA0101202303A0059090",
+      "shopName": "공명",
+      "shopClass": "카페",
+      "lat": 37.5499066996067,
+      "lon": 126.922040650838,
+      "address": "서울특별시 마포구 와우산로17길 11-8",
+      "node": 2898,
+      "snap": 13.2
+    },
+    {
+      "name": "홍대 벽화거리",
+      "cat": "culture",
+      "price": 0,
+      "unit": "공공 보행공간 자유 산책",
+      "priceUrl": "https://trip.happynowinfo.com/place/2500145/",
+      "hoursUrl": "https://trip.happynowinfo.com/place/2500145/",
+      "weekday": [
+        [
+          0,
+          1440
+        ]
+      ],
+      "weekend": [
+        [
+          0,
+          1440
+        ]
+      ],
+      "duration": 60,
+      "hours": "00:00-24:00",
+      "rest": "연중무휴",
+      "id": "2500145",
+      "tourId": "2500145",
+      "tourUrl": "https://trip.happynowinfo.com/place/2500145/",
+      "address": "서울특별시 마포구 상수동",
+      "lat": 37.551,
+      "lon": 126.9243,
+      "node": 2899,
+      "snap": 5.5
+    },
+    {
+      "name": "홍익문화공원",
+      "cat": "culture",
+      "price": 0,
+      "unit": "공공 보행공간 자유 산책",
+      "priceUrl": "https://trip.happynowinfo.com/place/3076217/",
+      "hoursUrl": "https://trip.happynowinfo.com/place/3076217/",
+      "weekday": [
+        [
+          0,
+          1440
+        ]
+      ],
+      "weekend": [
+        [
+          0,
+          1440
+        ]
+      ],
+      "duration": 60,
+      "hours": "00:00-24:00",
+      "rest": "연중무휴",
+      "id": "3076217",
+      "tourId": "3076217",
+      "tourUrl": "https://trip.happynowinfo.com/place/3076217/",
+      "address": "서울특별시 마포구 와우산로21길 19-3 (서교동)",
+      "lat": 37.5522,
+      "lon": 126.9233,
+      "node": 2900,
+      "snap": 14.6
+    }
+  ],
+  "nearby": 2277,
+  "seoul": 552422,
+  "checked": "2026-12-11"
+}
