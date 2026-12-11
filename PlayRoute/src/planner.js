@@ -269,7 +269,7 @@ const Planner = (() => {
       events.push({ kind, route: route.slice(), message });
   }
 
-  // 백트래킹: 유형·장소를 선택하고 되돌아가며 최선의 완성 코스를 찾는다.
+  // 알고리즘: 백트래킹 유형·장소를 선택하고 되돌아가며 최선의 완성 코스를 찾는다.
   function backtracking(ctx) {
     const clock = performance.now(),
       events = [];
@@ -282,8 +282,10 @@ const Planner = (() => {
       reasons: {},
     };
     let best = null;
+    // 자료구조 : 스택
     const steps = [],
       ids = [],
+       // 자료구조 : 집합(Set)
       used = new Set();
     function cut(reason, name) {
       stats.cut++;
@@ -345,6 +347,7 @@ const Planner = (() => {
       events = [],
       steps = [],
       ids = [],
+      //자료구조 · 집합(Set)
       used = new Set();
     const stats = { checks: 0, eventCount: 0 };
     let state = initial(ctx);
